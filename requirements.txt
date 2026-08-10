@@ -1,0 +1,8 @@
+ultralytics==8.3.161
+torch
+torchvision
+torchaudio
+streamlit==1.44.1
+opencv-python==4.11.0.86
+pillow==11.2.1
+numpy==2.2.5

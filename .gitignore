@@ -1,0 +1,39 @@
+# ── Model weights (share via Google Drive — too large for GitHub) ────────────
+*.pt
+*.pth
+*.onnx
+
+# ── Training runs (contain model weights) ───────────────────────────────────
+runs/
+
+# ── Datasets & images (too large — not needed to run the project) ────────────
+dataset1/
+dataset2/
+combined_pothole/
+RD2022/
+obstacle_dataset/
+images/
+out/
+dataset/
+
+# ── Large binary files ───────────────────────────────────────────────────────
+*.pdf
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# ── Node ─────────────────────────────────────────────────────────────────────
+node_modules/
+pothole-map/dist/
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
